@@ -1,4 +1,4 @@
-Hashtag wip dat wip
+Code done by AuggieCore!
 
 # <div align="center"> ﹒ 𖧧　𓏼  " Joestar. Joseph Joestar. But just call me JoJo. " 
 
