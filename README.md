@@ -8,7 +8,7 @@ Hashtag wip dat wip
 
 $${\color{LightGreen}"  𝄞    ⧽ㅤjodio   ◞  🪽゛ "}$$ 
   <br>
- <div align="center">  <img src=https://file.garden/agOhD9NWGgx4Co9S/PPP_Caesar3_Shock.png>
+ <div align="center">  <img src=https://file.garden/agOhD9NWGgx4Co9S/Joseph_PPP_Title_Screen.png width=200>
     <div align="center">   ⠀<img src="https://visitor-badge.laobi.icu/badge?page_id=adragonasbodypillow.dragonasbodypillow&left_color=Green&right_color=lightgreen&left_text=GUESTS!&style=flat_square"/> ꒰ <img src=https://file.garden/agOhD9NWGgx4Co9S/26d39b36.gif> ꒱ 
 
 [ 𓏵 Strawpage 𓏼](https://wiltingfeathers.straw.page)ㅤㅤ[ 𓏵 ATA Book 𓏼](https://auggiecore.atabook.org/?page=1)ㅤㅤ[ 𓏵 Rentry 𓏼](https://rentry.co/auggiecore)
