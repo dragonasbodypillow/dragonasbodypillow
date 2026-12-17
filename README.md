@@ -19,14 +19,7 @@ $${\color{LightGreen}"  𝄞    ⧽ㅤjodio   ◞  🪽゛ "}$$
 <div></div>
  ⠀ ⠀
  <img src=https://file.garden/agOhD9NWGgx4Co9S/8cb47556.gif>⠀ ⠀
-  <br>
-     <div> 🌙 : Offtab . DNIUCF . Menu (Don't use it that much)
-     <br>
-     ⛔️ : Online . Int . (Mainly use)
-      <br>
-       ⠀
- ⠀ ⠀<div></div>
  ⠀ ⠀
  <img src=https://file.garden/agOhD9NWGgx4Co9S/c10c09979f54738f1174515689365a78.png hight=250 width =250>
        
-me and [Twin](https://github.com/dragonasbodypillow)
+me and [Twin](https://github.com/AuggieCore)
