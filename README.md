@@ -11,14 +11,14 @@ $${\color{LightGreen}"  𝄞    ⧽ㅤjodio   ◞  🪽゛ "}$$
  <div align="center">  <img src=https://file.garden/agOhD9NWGgx4Co9S/Joseph_PPP_Title_Screen.png width=200>
     <div align="center">   ⠀<img src="https://visitor-badge.laobi.icu/badge?page_id=adragonasbodypillow.dragonasbodypillow&left_color=Green&right_color=lightgreen&left_text=GUESTS!&style=flat_square"/> ꒰ <img src=https://file.garden/agOhD9NWGgx4Co9S/2PL4rkO.gif> ꒱ 
 
-[ 𓏵 Strawpage 𓏼](https://wiltingfeathers.straw.page)ㅤㅤ[ 𓏵 ATA Book 𓏼](https://auggiecore.atabook.org/?page=1)ㅤㅤ[ 𓏵 Rentry 𓏼](https://rentry.co/auggiecore)
+[ 𓏵 YouTube 𓏼](https://www.youtube.com/channel/UCXh4KaM3-Rr2N0e19drza9g)ㅤㅤ[ 𓏵 Spotify 𓏼](https://open.spotify.com/user/31m5khobti6vk2clh6sif7vqvwtm?si=a7cfb3ef2506476c)ㅤㅤ[ 𓏵 Steam 𓏼](https://steamcommunity.com/profiles/76561199801040054)
 
-<img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_02af56eb2df4f85f07ca1ad2bbd83a77_a3c36ae2_100.png> <img src=https://file.garden/agOhD9NWGgx4Co9S/tumblr_7db8a0a41fbee7c70ba043b7f099c260_e2418330_100.png>
+<img src=https://file.garden/agOhD9NWGgx4Co9S/Untitled20_20261217012418.png> <img src=https://file.garden/agOhD9NWGgx4Co9S/Untitled20_20261217012439.png>
 
-𝔹𝕐𝕀. Hello, My name is Augustine but feel free to call me Auggie or Caesar! I have Autism, ADHD, and Dyslexia, and have been diagnosed for three years. I have a very difficult time spelling and pronouncing my words correctly, so don’t point it out.
+𝔹𝕐𝕀. WIP
 <div></div>
  ⠀ ⠀
- <img src=https://file.garden/agOhD9NWGgx4Co9S/dc92ff7f.png>⠀ ⠀
+ <img src=https://file.garden/agOhD9NWGgx4Co9S/8cb47556.gif>⠀ ⠀
   <br>
      <div> 🌙 : Offtab . DNIUCF . Menu (Don't use it that much)
      <br>
